@@ -1,0 +1,33 @@
+import CC2
+
+#print axioms CC2.Problems.Majority.Direct.near_quadratic_gates
+#print axioms CC2.Problems.Majority.Direct.near_cubic_wires
+#print axioms CC2.Problems.Majority.Direct.per_input
+#print axioms CC2.Problems.Majority.Direct.pair_price
+#print axioms CC2.Problems.Majority.Direct.crossing_pair
+#print axioms CC2.Problems.Majority.Direct.crossing_total
+#print axioms CC2.Problems.Majority.Direct.threshold_gates
+#print axioms CC2.Problems.Majority.Direct.threshold_wires
+#print axioms CC2.Problems.Majority.Direct.threshold_per_input
+#print axioms CC2.Problems.Majority.Direct.step_gates
+#print axioms CC2.Problems.Majority.Direct.step_wires
+#print axioms CC2.Problems.Majority.Direct.step_per_input
+#print axioms CC2.Problems.Majority.Direct.project_gates
+#print axioms CC2.Problems.Majority.Direct.project_wires
+#print axioms CC2.Problems.Majority.Direct.symmetric_run
+#print axioms CC2.Problems.Majority.Direct.symmetric_run_below
+#print axioms CC2.Problems.Majority.Direct.majority_xor_parity
+#print axioms CC2.Moduli.Threshold.near_quadratic_gates
+#print axioms CC2.Moduli.Threshold.near_cubic_wires
+#print axioms CC2.Moduli.Threshold.per_input
+#print axioms CC2.Moduli.Threshold.threshold_gates
+#print axioms CC2.Moduli.Threshold.threshold_per_input
+#print axioms CC2.Moduli.Threshold.mod6_gates
+#print axioms CC2.Moduli.Threshold.mod10_gates
+#print axioms CC2.Problems.Majority.Moduli.near_quadratic
+#print axioms CC2.Problems.Majority.Moduli.near_quadratic_input
+#print axioms CC2.Problems.Majority.Moduli.near_quadratic_mgate
+#print axioms CC2.Problems.Majority.Moduli.ten_over_six
+#print axioms CC2.DirectWires.majority_wired
+#print axioms CC2.DirectWires.majority_prime_power_wired
+#print axioms CC2.DirectWires.majority_rows_wired
